@@ -19,7 +19,7 @@ let package = Package(
     ),
     .package(
       url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
-      "12.0.0"..<"13.0.0"
+      "13.0.0"..<"14.0.0"
     ),
   ],
   targets: [
@@ -34,8 +34,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "PFXAdMobAdapter",
-      url: "https://github.com/CyberAgentAI/caprofitx-admobadapter-ios/releases/download/4.5.0/PFXAdMobAdapter.xcframework.zip",
-      checksum: "03730a80b5675a41071a535450bfcbc6532cc5f286ed663c960de4a981ccd728"
+      url: "https://github.com/CyberAgentAI/caprofitx-admobadapter-ios/releases/download/4.7.0/PFXAdMobAdapter.xcframework.zip",
+      checksum: "4adcda4352a595762eb94e83ebf53d43b70494a1ab04d125e4d0d031614f4eda"
     )
   ]
 )
